@@ -1,0 +1,9 @@
+# Prompt to paste into Google AI Studio
+
+Build an interactive APDS revision quiz for the two confirmed homeworks (student simulation and Titanic). Read the supplied CodeReplay JSON, source notebooks and selected Markdown notes. Treat actual homework code as the primary source. Use each .5 companion as a code-recall reference and the main notes as theory/decision explanations.
+
+Test complete code reconstruction, missing parameters, exact signatures, return types, output prediction, bug fixing, chart selection and chart interpretation, statistical calculations, pipeline order and the reason behind each choice. For Titanic, ask why each original column is kept/dropped, why engineered columns are added, when imputation/encoding/scaling is required, why outlier detection is not automatic deletion, how training-only transformations prevent leakage, why logistic regression and KNN are compared, and why CV rather than test performance selects the model. Include questions with plausible alternative choices and explain the tradeoffs.
+
+For student simulation, distinguish generation, enrichment and cohort statistics, date boundaries and age, mean versus median, sample versus population standard deviation, formatted output, path/file handling, assertions and optional visualization.
+
+Use progressive difficulty, shuffled answer positions, typed code and numerical answers, step-by-step corrections, spaced recall of missed concepts, a mastery tracker per homework and concept, and PC-friendly layout. Do not reveal answers before submission. Mark optional material clearly. PCA, formal feature selection and decision trees are supplementary, not part of the actual Titanic notebook. Do not quiz unrelated TAI/image-processing material even if shared notes contain it. Do not invent accuracy figures or imply that feature engineering always improves the model.
